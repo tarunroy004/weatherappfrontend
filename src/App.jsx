@@ -10,7 +10,7 @@ function App() {
     setWeather(null);
     if (!city) return setError('City cannot be empty');
     try {
-      const response = await fetch(`http://localhost:5000/weather?city=${city}`);
+      const response = await fetch(`https://weatherappbackend-pt85.onrender.com/weather?city=${city}`);
       const data = await response.json();
       if (data.error) {
         setError(data.error);
